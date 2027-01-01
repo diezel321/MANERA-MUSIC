@@ -1,0 +1,1 @@
+const button=document.getElementById('play');const state=document.getElementById('state');button.addEventListener('click',()=>{state.textContent='Демо-плеер запущен. Для воспроизведения музыки нужен подключённый легальный каталог.';});
